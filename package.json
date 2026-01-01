@@ -2,22 +2,35 @@
   "name": "nextjs-screenshare-vidoe-chat-message-app-2026",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
+    "dev:server": "nodemon backend/server.js",
+    "dev:all": "npm run dev & npm run dev:server",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "start:server": "node backend/server.js",
+    "lint": "eslint",
+    "reset-project": "rimraf .next node_modules && npm cache verify && npm ci"
   },
   "dependencies": {
+    "agora-access-token": "^2.0.4",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nanoid": "^5.1.6",
     "next": "16.1.1",
+    "nodemon": "^3.1.11",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "uuid": "^11.0.4",
+    "ws": "^8.18.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.1.1",
+    "rimraf": "^6.1.2",
     "tailwindcss": "^4"
   }
 }
